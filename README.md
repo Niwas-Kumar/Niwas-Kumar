@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Niwas%20Kumar&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Engineer%20%7C%20Builder%20%7C%20Curious%20Mind&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Niwas%20Kumar&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=AI%20Trainee%20%7C%20Python%20%7C%20GenAI%20%7C%20Backend&descAlignY=55&descSize=18" width="100%"/>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=900&color=F75C7E&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Niwas+Kumar;Engineer+who+likes+building+things;Exploring+AI+%26+modern+web+development;Learning+something+new+every+day+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=900&color=F75C7E&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Niwas+Kumar;AI+Trainee+%40+PhysicsWallah;Building+AI+automation+tools;Python+%C2%B7+GenAI+%C2%B7+OCR+%C2%B7+Spring+Boot" alt="Typing SVG" />
 
 <br/>
 
@@ -15,18 +15,12 @@
 
 ## 👋 About Me
 
-<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+I'm a **Computer Science graduate (2026)** working as an **AI Trainee at PhysicsWallah**, where I build AI-driven automation tools for academic content workflows.
 
-I'm an engineer who enjoys **building things, solving problems, and learning along the way.**
-
-* 💻 Working mainly with **JavaScript, React, and modern web technologies**
-* 🌱 Currently exploring **TypeScript, AI, and better ways to build software**
-* 🧩 I enjoy understanding problems and turning ideas into working solutions
-* 🎨 Interested in **clean UI, good UX, and maintainable code**
-* 🔧 I learn mostly by **building and experimenting**
-* ⚡ Always curious about new tools, technologies, and ideas
-
-<br clear="right"/>
+* 🤖 Working with **Python, Generative AI (LLM APIs), OCR and document AI**
+* ⚙️ Building **backend services and REST APIs** with **FastAPI** and **Spring Boot**
+* 🧠 Interested in **applied ML, computer vision and LLM-powered tools**
+* 🎯 Looking to grow as an **AI / ML Engineer**
 
 ---
 
@@ -34,34 +28,36 @@ I'm an engineer who enjoys **building things, solving problems, and learning alo
 
 <div align="center">
 
-### 💻 Languages & Frameworks
+### 🤖 AI / ML
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,redux,tailwind,nextjs&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,opencv,sklearn&theme=dark" />
 </p>
 
-### 🎨 Design & Styling
+### ⚙️ Backend & Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,sass,bootstrap&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,java,spring,js,ts&theme=dark" />
 </p>
 
-### 🔧 Tools
+### 🗄️ Data & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vite,webpack,postman,vscode,npm&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,firebase,docker,git,github,postman,vscode&theme=dark" />
 </p>
 
 </div>
 
 ---
 
-## 🚀 What I'm Exploring
+## 🚀 Featured Projects
 
-* 🤖 AI and AI-assisted development
-* 🌐 Modern web development
-* 🧠 Problem solving and system thinking
-* ⚙️ Better developer tools and workflows
+| Project | What it does | Stack |
+|---|---|---|
+| [**NeuraScan AI**](https://github.com/Niwas-Kumar/neurascan-python-ai) | REST API using CNNs and computer vision to help detect early signs of learning disorders | Python · CNN · OpenCV · Flask |
+| [**NeuraScan Backend**](https://github.com/Niwas-Kumar/neurascan-backend) | Spring Boot 3 backend for the NeuraScan platform | Java · Spring Boot · MySQL |
+| [**URL Shortener**](https://github.com/Niwas-Kumar/urlshortener) | Full-stack URL shortening service | Java · Spring Boot · MySQL |
+| [**E-Wallet**](https://github.com/Niwas-Kumar/E-wallet-Project) | Wallet backend with registration, login and security | Java · Spring Boot |
 
 ---
 
@@ -104,14 +100,14 @@ width="55%"
 
 ## 🌱 Currently
 
-```javascript
-const niwas = {
-  role: "Engineer",
-  building: "Web applications & useful things",
-  exploring: ["AI", "Web", "Automation"],
-  learning: "Something new every day",
-  approach: "Build → Learn → Improve",
-};
+```python
+niwas = {
+    "role": "AI Trainee @ PhysicsWallah",
+    "building": "AI automation tools (document processing, OCR)",
+    "stack": ["Python", "FastAPI", "LLM APIs", "Spring Boot"],
+    "learning": ["DSA", "Machine Learning", "LLM apps & RAG"],
+    "goal": "AI / ML Engineer",
+}
 ```
 
 ---
@@ -127,7 +123,7 @@ const niwas = {
   />
 </a>
 
- 
+ 
 
 <a href="https://leetcode.com/u/Niwas_1/" target="_blank">
   <img
@@ -136,7 +132,7 @@ const niwas = {
   />
 </a>
 
- 
+ 
 
 <a href="mailto:niwask166@gmail.com">
   <img
