@@ -57,7 +57,7 @@ I'm a **Computer Science graduate (2026)** working as an **AI Trainee at Physics
 | [**NeuraScan AI**](https://github.com/Niwas-Kumar/neurascan-python-ai) | REST API using CNNs and computer vision to help detect early signs of learning disorders | Python · CNN · OpenCV · Flask |
 | [**NeuraScan Backend**](https://github.com/Niwas-Kumar/neurascan-backend) | Spring Boot 3 backend for the NeuraScan platform | Java · Spring Boot · MySQL |
 | [**URL Shortener**](https://github.com/Niwas-Kumar/urlshortener) | Full-stack URL shortening service | Java · Spring Boot · MySQL |
-| [**E-Wallet**](https://github.com/Niwas-Kumar/E-wallet-Project) | Wallet backend with registration, login and security | Java · Spring Boot |
+
 
 ---
 
